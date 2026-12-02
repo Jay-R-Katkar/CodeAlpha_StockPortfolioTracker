@@ -1,0 +1,6 @@
+=== Portfolio Summary ===
+TSLA - Qty: 78 x $250.00 = $19500.00
+GOOGL - Qty: 89 x $140.00 = $12460.00
+AMZN - Qty: 98 x $145.00 = $14210.00
+
+Total Investment Value: $46170.00
